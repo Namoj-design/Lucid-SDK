@@ -1,0 +1,18 @@
+{
+  "project_name": "demo-project",
+  "project_type": "unknown",
+  "project_root": "/Users/namojperiakumar/Desktop/Lucid SDK/examples/demo-project",
+  "data_directory": ".lucid",
+  "log_patterns": [
+    "*.log",
+    "logs/**/*.log",
+    "*.jsonl"
+  ],
+  "exclude_patterns": [
+    "node_modules/**",
+    "venv/**",
+    ".git/**"
+  ],
+  "ai_enabled": false,
+  "openai_api_key": null
+}

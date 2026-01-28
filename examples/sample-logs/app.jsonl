@@ -1,0 +1,15 @@
+{"timestamp": "2026-01-28T10:15:23Z", "level": "ERROR", "message": "Failed to connect to database", "error": "Connection timeout after 5000ms", "service": "api-server", "endpoint": "/api/users"}
+{"timestamp": "2026-01-28T10:15:45Z", "level": "INFO", "message": "User login successful", "user_id": "user123", "action": "login"}
+{"timestamp": "2026-01-28T10:16:12Z", "level": "ERROR", "message": "Failed to connect to database", "error": "Connection timeout after 5000ms", "service": "api-server", "endpoint": "/api/orders"}
+{"timestamp": "2026-01-28T10:17:34Z", "level": "WARN", "message": "Slow query detected", "duration_ms": 2450, "endpoint": "/api/products", "query": "SELECT * FROM products"}
+{"timestamp": "2026-01-28T10:18:22Z", "level": "ERROR", "message": "Failed to connect to database", "error": "Connection timeout after 5000ms", "service": "api-server", "endpoint": "/api/checkout"}
+{"timestamp": "2026-01-28T10:19:45Z", "level": "ERROR", "message": "Validation error", "error": "Email is required", "endpoint": "/api/register"}
+{"timestamp": "2026-01-28T10:20:11Z", "level": "INFO", "message": "Request processed", "duration_ms": 145, "endpoint": "/api/users", "status": 200}
+{"timestamp": "2026-01-28T10:21:33Z", "level": "ERROR", "message": "Failed to connect to database", "error": "Connection timeout after 5000ms", "service": "api-server", "endpoint": "/api/users"}
+{"timestamp": "2026-01-28T10:22:56Z", "level": "WARN", "message": "Slow query detected", "duration_ms": 3120, "endpoint": "/api/products", "query": "SELECT * FROM products WHERE category='electronics'"}
+{"timestamp": "2026-01-28T10:23:12Z", "level": "ERROR", "message": "Payment processing failed", "error": "Gateway timeout", "endpoint": "/api/checkout", "user_id": "user456"}
+{"timestamp": "2026-01-28T10:24:45Z", "level": "INFO", "message": "Cache hit", "endpoint": "/api/products", "duration_ms": 12}
+{"timestamp": "2026-01-28T10:25:32Z", "level": "ERROR", "message": "Failed to connect to database", "error": "Connection timeout after 5000ms", "service": "api-server", "endpoint": "/api/orders"}
+{"timestamp": "2026-01-28T10:26:18Z", "level": "WARN", "message": "High memory usage", "memory_mb": 1850, "threshold_mb": 2048}
+{"timestamp": "2026-01-28T10:27:44Z", "level": "ERROR", "message": "Authentication failed", "error": "Invalid token", "endpoint": "/api/profile"}
+{"timestamp": "2026-01-28T10:28:59Z", "level": "INFO", "message": "Request processed", "duration_ms": 234, "endpoint": "/api/orders", "status": 200}
